@@ -587,7 +587,7 @@ section {
     z-index: -1;
     pointer-events: none;
 
-    background-color: #f8f3f3;
+    /* background-color: #f8f3f3;
     background-image:
         linear-gradient(#c6bdbd 2.2px, transparent 2.2px),
         linear-gradient(90deg, #c6bdbd 2.2px, transparent 2.2px),
@@ -600,21 +600,16 @@ section {
     -webkit-mask-size: 100% 100%;
     mask-size: 100% 100%;
     -webkit-mask-repeat: no-repeat;
-    mask-repeat: no-repeat;
+    mask-repeat: no-repeat; */
 }
 
 .box-tugas{
-    /* scrollbar-width: none; */
-    /* margin-top: 10%; */
     display: flex;
     flex-wrap: nowrap;
     justify-content: flex-start;
     gap: 70px;
     width: max-content;
-    /* overflow-y: hidden;
-    overflow-x: auto; */
     padding: 40px 23px;
-    /* scroll-snap-type: proximity; */
     align-items: center;
     perspective: 1000px;
 }
@@ -622,8 +617,6 @@ section {
 .box-front{
     padding: 10px;
     background-color: #ffffff;
-    /* width: 250px;
-    height: 350px; */
     border-radius: 10px;
     display: flex;
     flex-direction: column;
@@ -1135,8 +1128,125 @@ body {
 
 /* GuestBook-End */
 
-/* footer */
+/* lore */
+.conteiner-lore {
+    position: relative;
+    top: 350px;
+}
 
+.text-lore {
+    /* position: absolute; */
+    top: 0;
+    font-family: "pixel";
+    align-items: start;
+}
+
+.text-lore h1 {
+    font-size: 7.5rem;
+    line-height: 0.9;
+}
+
+.lore {
+    position: relative;
+    width: 100%;
+    overflow-x: clip;
+}
+
+.h1-lore {
+    position: relative;
+    min-height: 800px;
+    padding-top: 24px;
+}
+
+.text-lore h1 {
+    position: sticky;
+    top: 20px; /* Jarak dari atas layar saat menempel */
+    font-size: 7.5rem;
+    line-height: 0.9;
+    margin: 0;
+}
+
+.hscroll-lore {
+    position: relative;
+    bottom: 300px;
+    width: 100%;
+    overflow-x: clip;
+}
+
+.hscroll-sticky-lore {
+    position: sticky;
+    top: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.conteiner-lore {
+    position: relative;
+    width: 100%;
+    /* padding: 0 4%; */
+    box-sizing: border-box;
+}
+
+.box-lore {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    width: max-content;
+    will-change: transform;
+}
+
+.lore-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+    width: max-content;
+}
+
+.card-year {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 250px;
+    height: 140px;
+    background-color: #c1c1c1;
+    border-radius: 10px;
+    text-align: center;
+    perspective: 1000px;
+}
+
+.lore-slider {
+    position: relative;
+    width: 100%;
+    height: 40px;
+}
+
+.hr-lore {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    height: 2px;
+    background-color: #b3261e;
+    border: none;
+    margin: 0;
+}
+
+.pokeball-roll {
+    position: absolute;
+    top: 50%;
+    left: 0px;
+    width: 30px;
+    height: auto;
+    transform: translateY(-50%) rotate(0deg);
+    will-change: transform;
+}
+/* lore end */
+
+/* footer */
 footer {
     position: relative;
     padding: 6%;
@@ -1177,7 +1287,6 @@ footer {
 }
 
 /* footer-end */
-
 hr{
     background-color: #00000057;
     width: 200px;
